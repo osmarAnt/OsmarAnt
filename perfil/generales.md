@@ -1,10 +1,5 @@
 # Osmar Antonio Hernandez Herrera
-### lorem ipsum  lorem ipsum  lorem ipsum  lorem ipsum  lorem ipsum  lorem ipsum  lorem ipsum  lorem ipsum  lorem ipsum  lorem ipsum  lorem ipsum  lorem ipsum  lorem ipsum  lorem ipsum  lorem ipsum  lorem ipsum  lorem ipsum  lorem ipsum  lorem ipsum  lorem ipsum  lorem ipsum  lorem ipsum  lorem ipsum  lorem ipsum  lorem ipsum 
 
-## datos de contacto
-### telefono: 555-555-555
-### sitio web: misitioweb.com
-### github: OsmarAnt
-### correo: correodeejemplo@hotmail.com
+*Por ahora soy estudiante de ingenieria en sistemas y en este perfil subo tareas y algun proyecto random*
 
 ### [regresar](README.md)
