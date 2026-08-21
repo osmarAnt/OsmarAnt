@@ -8,6 +8,5 @@
 # idiomas
 1. español
 1. ingles
-1. latin
 
 ### [regresar](README.md)
